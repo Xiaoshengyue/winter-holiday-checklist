@@ -413,7 +413,7 @@
                     </div>
                     
                     <div style="margin: 15px 0;">
-                        <label><input type="checkbox" id="chineseReading"> 阅读30分钟</label><br>
+                        <label><input type="checkbox" id="chineseReading"> 阅读30分钟(语文书课文生词)</label><br>
                         <label><input type="checkbox" id="chineseWriting"> 写日记或小作文</label>
                     </div>
                     
@@ -462,7 +462,7 @@
                     
                     <h4>本周重点</h4>
                     <div style="margin-bottom: 15px;">
-                        <label><input type="checkbox" id="pianoNew"> 新曲目练习：<input type="text" id="newSong" value="小星星变奏曲" style="width: 150px;"> <input type="number" id="newMinutes" min="0" max="60" value="15" style="width: 50px; text-align: center;"> 分钟</label><br>
+                        <label><input type="checkbox" id="pianoNew"> 新曲目练习：<input type="text" id="newSong" value="俄罗斯波尔卡" style="width: 150px;"> <input type="number" id="newMinutes" min="0" max="60" value="15" style="width: 50px; text-align: center;"> 分钟</label><br>
                         <label><input type="checkbox" id="pianoRhythm"> 节奏训练：<input type="number" id="rhythmMinutes" min="0" max="30" value="5" style="width: 50px; text-align: center;"> 分钟</label><br>
                         <label><input type="checkbox" id="pianoPerformance"> 完整演奏给家人听（每周一次）</label>
                     </div>
@@ -552,9 +552,9 @@
                 <p>累计星星：<strong id="totalStars">8</strong> 颗</p>
                 <p>可兑换奖励：</p>
                 <ul style="margin-left: 20px; margin-top: 10px;">
-                    <li>5颗星星：自由娱乐卡（额外30分钟电子设备时间）</li>
+                    <li>5颗星星：自由娱乐卡（额外50分钟电子设备时间）</li>
                     <li>10颗星星：美味决定卡（决定一次家庭晚餐菜品）</li>
-                    <li>15颗星星：活动选择卡（选择一次周末家庭活动）</li>
+                    <li>15颗星星：积分卡（1颗星星1积分）</li>
                     <li>20颗星星：特别奖励（自选小礼物）</li>
                 </ul>
                 <button id="redeemBtn" style="margin-top: 15px; width: 100%;"><i class="fas fa-gift"></i> 兑换奖励</button>
@@ -896,9 +896,9 @@
             const totalStars = parseInt(document.getElementById('totalStars').textContent);
             
             if (totalStars >= 20) {
-                alert(`恭喜！您可以使用 ${totalStars} 颗星星兑换特别奖励！\n\n可选奖励：\n1. 自由娱乐卡（5颗星星）\n2. 美味决定卡（10颗星星）\n3. 活动选择卡（15颗星星）\n4. 特别奖励（20颗星星）`);
+                alert(`恭喜！您可以使用 ${totalStars} 颗星星兑换特别奖励！\n\n可选奖励：\n1. 自由娱乐卡（5颗星星）\n2. 美味决定卡（10颗星星）\n3. 积分卡（15颗星星）\n4. 特别奖励（20颗星星）`);
             } else if (totalStars >= 15) {
-                alert(`恭喜！您可以使用 ${totalStars} 颗星星兑换奖励！\n\n可选奖励：\n1. 自由娱乐卡（5颗星星）\n2. 美味决定卡（10颗星星）\n3. 活动选择卡（15颗星星）`);
+                alert(`恭喜！您可以使用 ${totalStars} 颗星星兑换奖励！\n\n可选奖励：\n1. 自由娱乐卡（5颗星星）\n2. 美味决定卡（10颗星星）\n3. 积分卡（15颗星星）`);
             } else if (totalStars >= 10) {
                 alert(`恭喜！您可以使用 ${totalStars} 颗星星兑换奖励！\n\n可选奖励：\n1. 自由娱乐卡（5颗星星）\n2. 美味决定卡（10颗星星）`);
             } else if (totalStars >= 5) {
@@ -965,3 +965,4 @@
 </body>
 
 </html>
+
